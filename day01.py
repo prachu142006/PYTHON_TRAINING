@@ -1,35 +1,35 @@
-# print("Hello World");
+print("Hello World");
 
 # Find the greater number between two variables
-# a=10;
-# b=20;
-# print("GREATER NUMBER:",max(a,b));
+a=10;
+b=20;
+print("GREATER NUMBER:",max(a,b));
 
-#taking input and checking eligibiltiy to vote
-# age = int(input("Enter your age:"));
-# if(age>=18):
-#     print("you are eligible to vote");
-# else:
-#     print("you are not eligible to vote");
-# Criteria_age = 18;
-# if(age>=Criteria_age):
-#     print("you are eligible to vote");
-# else:
-#     print("you are not eligible to vote");
+# taking input and checking eligibiltiy to vote
+age = int(input("Enter your age:"));
+if(age>=18):
+    print("you are eligible to vote");
+else:
+    print("you are not eligible to vote");
+Criteria_age = 18;
+if(age>=Criteria_age):
+    print("you are eligible to vote");
+else:
+    print("you are not eligible to vote");
 
-#Balance checking
-# min_balance = 2000;
-# curr_balance = 8000;
-# withdraw_amt = int(input("Enter the amount you want to withdraw:"));
-# if(withdraw_amt > curr_balance):
-#     print("Insufficient balance");
-# elif(curr_balance - withdraw_amt < min_balance):
-#     print("insufficient balance,you need to maintain a minimum balance of",min_balance);
-# elif(withdraw_amt <= 0):
-#     print("Please enter a valid withdrawal amount");
-# else:
-#     balance = curr_balance - withdraw_amt
-#     print("your current balance is:",balance);
+# Balance checking
+min_balance = 2000;
+curr_balance = 8000;
+withdraw_amt = int(input("Enter the amount you want to withdraw:"));
+if(withdraw_amt > curr_balance):
+    print("Insufficient balance");
+elif(curr_balance - withdraw_amt < min_balance):
+    print("insufficient balance,you need to maintain a minimum balance of",min_balance);
+elif(withdraw_amt <= 0):
+    print("Please enter a valid withdrawal amount");
+else:
+    balance = curr_balance - withdraw_amt
+    print("your current balance is:",balance);
 
 
 #Calculator

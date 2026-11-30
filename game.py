@@ -1,3 +1,5 @@
+#rock,paper,scissors game
+
 import random
 
 print("welcome to Rock-Paper-Scissors!\n")

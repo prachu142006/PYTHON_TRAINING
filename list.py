@@ -2,12 +2,14 @@
 student_list = ['neha','amit','john','seema']
 print(student_list)
 
+#print student at position 2 ->john
 print(student_list[2])
+
+#updated student name at position 2
 student_list[2] = "janvi"
 print(student_list[2])
 
-print("\n")
-
+# printing students one by one
 for student in student_list:
     print(student)
 
@@ -18,12 +20,16 @@ print(employees)
 #adding new value in list
 employees.append('Ram')
 print(employees)
+#remove value form list
 employees.remove('diya')
 print(employees)
 del employees[1]
+
+#print values one by one
 for emp in employees:
     print(emp)
 
+#print largest number from list
 list = [23,60,32,5,21]
 largest= list[0]
 
@@ -33,7 +39,7 @@ for num in list:
       
 print(largest,"is largest")
 
-
+#print smallest number from list
 list = [23,60,32,5,21]
 smallest= list[0]
 
@@ -43,7 +49,7 @@ for num in list:
       
 print(smallest,"is smallest")
 
-
+#print even and odd numbers from list
 list = [23,60,32,7,21,4,34,9,33]
 evencount =0
 oddcount = 0

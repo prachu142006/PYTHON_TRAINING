@@ -1,6 +1,6 @@
 
 #simple banking application
-"""isRunning = True
+isRunning = True
 Balance = 8000
 
 while isRunning:
@@ -40,7 +40,9 @@ while isRunning:
         isRunning = False
 
     else:
-        print("Invalid Choice")"""
+        print("Invalid Choice")
+
+
 
 #using function
 
