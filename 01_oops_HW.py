@@ -1,27 +1,27 @@
-# class Dog:
-#     def __init__(self,name,breed):
-#         self.name = name
-#         self.breed = breed
+class Dog:
+    def __init__(self,name,breed):
+        self.name = name
+        self.breed = breed
 
 
-#     def display(self):
-#         print(f'The dog name is {self.name} and it is of breed {self.breed}')
+    def display(self):
+        print(f'The dog name is {self.name} and it is of breed {self.breed}')
 
 
-# dog_1 = Dog("Tommy","Labrador")
-# dog_1.display()
+dog_1 = Dog("Tommy","Labrador")
+dog_1.display()
 
-# dog_2 = Dog("Rocky","German Shepherd")
-# dog_2.display()
+dog_2 = Dog("Rocky","German Shepherd")
+dog_2.display()
 
-# dog_3 = Dog("Bruno","Pug")
-# dog_3.display()
+dog_3 = Dog("Bruno","Pug")
+dog_3.display()
 
-# dog_4 = Dog("Max","Golden Retriever")
-# dog_4.display()
+dog_4 = Dog("Max","Golden Retriever")
+dog_4.display()
 
-# dog_5 = Dog("Buddy","Buldog")
-# dog_5.display()
+dog_5 = Dog("Buddy","Buldog")
+dog_5.display()
 
 
 
