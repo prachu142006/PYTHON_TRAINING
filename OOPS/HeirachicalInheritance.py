@@ -1,3 +1,4 @@
+#Hierarchical inheritance - multiple child class inherit from one parent class
 class Vehicle:
     def info(self):
         print("This is vehicle")
@@ -18,3 +19,4 @@ obj1.car_info("BMW")
 obj2 = Truck()
 obj2.info()
 obj2.truck_info('Ford')
+

@@ -43,19 +43,19 @@ print("area =",c1.cal_area())
 
 print("perimeter of circle = ",round(c1.cal_perimeter(),2))
 
-# create a class - Course_info 
+#create a class - Course_info 
 # collegeName ="Saraswati"
 # showInfo()
 
-# class Course_info:
-#     college_name = "Saraswati"
+class Course_info:
+    college_name = "Saraswati"
     
-#     def showInfo(self,course_name,duration):
-#         print(f"My course is {course_name} of duration {duration} at {self.college_name}")
+    def showInfo(self,course_name,duration):
+        print(f"My course is {course_name} of duration {duration} at {self.college_name}")
 
 
-# course = Course_info()
-# course.showInfo("IT","4")
+course = Course_info()
+course.showInfo("IT","4")
 
 
 

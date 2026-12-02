@@ -1,13 +1,16 @@
+#Multilevel inheritance -When one class inherits another class, and a third class inherits that child class, it is called Multilevel Inheritance.
+
 #Base class
 class Vehicle:
     def Vehicle_info(self):
         print("This is a vehicle")
 
+#derived class 1
 class Car(Vehicle):
     def car_info(self):
         print("This is a car")
 
-
+#derived class 2
 class ElectricCar(Car):
     def electric_info(self):
         print("This is an electric car")
@@ -15,12 +18,17 @@ class ElectricCar(Car):
 
 #creating object
 e1 = ElectricCar()
-
+# c1=Car()
 
 #calling methods
 e1.Vehicle_info()
 e1.car_info()
 e1.electric_info()
+# c1.Vehicle_info()
+# c1.car_info()
+#c1.electricCar()X this is not execute 
+#car can inherit only vehicle and electric car can inherit both car and vehicle
+
 
 
 #BASE CLASS
