@@ -11,66 +11,66 @@ try:
 
    if connection.is_connected():
       cursor = connection.cursor()
-      # insert_query = "INSERT INTO Employees(FirstName,LastName,Email,Salary,Gender,DepartmentID) VALUES('virat','kohli','abc@gmail.com',20000,'m',1)"
-      # cursor.execute(insert_query)
-      # connection.commit()
+      insert_query = "INSERT INTO Employees(FirstName,LastName,Email,Salary,Gender,DepartmentID) VALUES('virat','kohli','abc@gmail.com',20000,'m',1)"
+      cursor.execute(insert_query)
+      connection.commit()
       
-      #insert single value
-      # insert_query = """INSERT INTO Departments( DepartmentID,DepartmentName,Location)         
-      #                   VALUES(%s,%s,%s)"""
-      # values = ("7","comp","Delhi")
-      # cursor.execute(insert_query,values)
-      # connection.commit()
+      #    insert single value    #
+      insert_query = """INSERT INTO Departments( DepartmentID,DepartmentName,Location)         
+                        VALUES(%s,%s,%s)"""
+      values = ("7","comp","Delhi")
+      cursor.execute(insert_query,values)
+      connection.commit()
 
-      # #   insert multiple values ##
-      # insert_query = """INSERT INTO Departments( DepartmentID,DepartmentName,Location)         
-      #                         VALUES(%s,%s,%s)"""
-      # values = [
-      #           ("8","PR","pune"),
-      #           ("9","social media","Mumbai"),
-      #           ("10","NGO","Bangalore")
-      # ]
-      # cursor.executemany(insert_query,values)
-      # connection.commit()
+      #   insert multiple values ##
+      insert_query = """INSERT INTO Departments( DepartmentID,DepartmentName,Location)         
+                              VALUES(%s,%s,%s)"""
+      values = [
+                ("8","PR","pune"),
+                ("9","social media","Mumbai"),
+                ("10","NGO","Bangalore")
+      ]
+      cursor.executemany(insert_query,values)
+      connection.commit()
 
       ######### UPDATE row ####################
-      # query = "UPDATE Employees SET LastName = 'Sharma' where FirstName = 'virat'"
-      # cursor.execute(query)
-      # connection.commit()
+      query = "UPDATE Employees SET LastName = 'Sharma' where FirstName = 'virat'"
+      cursor.execute(query)
+      connection.commit()
 
 
       ######### Delete  row  ##############t
-      # parent_query = "DELETE FROM Employee_Project  where EmployeeID = 1"
-      # cursor.execute(parent_query)
-      # connection.commit()
-      # query = "DELETE from Employees where FirstName = 'Rahul'"
-      # cursor.execute(query)
-      # connection.commit()
+      parent_query = "DELETE FROM Employee_Project  where EmployeeID = 1"
+      cursor.execute(parent_query)
+      connection.commit()
+      query = "DELETE from Employees where FirstName = 'Rahul'"
+      cursor.execute(query)
+      connection.commit()
 
 
       ############## FETCH ALL ########################
-      # cursor.execute("SELECT *FROM Departments")
-      # myresult = cursor.fetchall()
-      # for data in myresult:
-      #    print(data)
+      cursor.execute("SELECT *FROM Departments")
+      myresult = cursor.fetchall()
+      for data in myresult:
+         print(data)
 
 
       ########## fetch using where clause ############
-      # query=("SELECT *FROM Departments where Location='Delhi'")
-      # cursor.execute(query)
-      # myresult = cursor.fetchall()
-      # for data in myresult:
-      #       print(data)
+      query=("SELECT *FROM Departments where Location='Delhi'")
+      cursor.execute(query)
+      myresult = cursor.fetchall()
+      for data in myresult:
+            print(data)
 
 
       ######### ORDER BY ##########
-      # cursor.execute("SELECT *FROM Employees ORDER BY FirstName")
-      # result = cursor.fetchall()
-      # for data in result:
-      #    print(data)
+      cursor.execute("SELECT *FROM Employees ORDER BY FirstName")
+      result = cursor.fetchall()
+      for data in result:
+         print(data)
 
 
-      ########## JOIN ################33
+      ########## JOIN ################
       query = """ select e.EmployeeID,
                     e.FirstName , e.LastName ,
                     p.ProjectID,

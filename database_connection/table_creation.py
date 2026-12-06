@@ -12,18 +12,19 @@ try:
     if connection.is_connected():
         cursor = connection.cursor()
 
+    ##    CREATING DATABASE    ##
+    cursor.execute("CREATE DATABASE IF NOT EXISTS newdatabase")
+    print("Database connected successfully")
 
-    # cursor.execute("CREATE DATABASE IF NOT EXISTS newdatabase")
-    # print("Database connected successfully")
-
-    # create_table_query = """CREATE TABLE IF NOT EXISTS users(
-    #    id INT AUTO_INCREMENT  PRIMARY KEY,
-    #    name VARCHAR(100) NOT NULL,
-    #    email VARCHAR(100) UNIQUE NOT NULL,
-    #    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-    # )"""
-    # cursor.execute(create_table_query)
-    # print("table created successfully")
+    ##    CREATING TABLE     ##
+    create_table_query = """CREATE TABLE IF NOT EXISTS users(
+       id INT AUTO_INCREMENT  PRIMARY KEY,
+       name VARCHAR(100) NOT NULL,
+       email VARCHAR(100) UNIQUE NOT NULL,
+       created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )"""
+    cursor.execute(create_table_query)
+    print("table created successfully")
 
     ##   DROPPING TABLE   ##
     drop_query = "DROP TABLE IF EXISTS users"
