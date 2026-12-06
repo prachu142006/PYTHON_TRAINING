@@ -1,0 +1,38 @@
+CREATE Database db_temp1;
+drop Database db_temp1;
+CREATE Database University_db;
+use University_db;
+
+CREATE TABLE Department(
+dept_id INT Primary key,
+dept_name VARCHAR(50) UNIQUE NOT NULL,
+hod VARCHAR(50)
+);
+
+CREATE TABlE Students(
+student_id INT PRIMARY KEY,
+student_name VARCHAR(50) NOT NULL,
+gender ENUM('Male','Female'),
+city VARCHAR(50),
+dept_id INT,
+admission_year INT,
+Foreign KEY (dept_id)
+REFERENCES Department(dept_id)
+);
+
+CREATE TABLE Courses(
+course_id INT PRIMARY KEY,
+course_name VARCHAR(50),
+credits INT CHECK(credits Between 2 AND 6)
+);
+
+CREATE TABLE Enrollments(
+email_id INT PRIMARY KEY,
+student_id INT,
+course_id INT,
+marks INT CHECK(marks BETWEEN 0 AND 100),
+FOREIGN KEY (student_id)
+REFERENCES Students(student_id),
+FOREIGN KEY (course_id)
+REFERENCES Courses(course_id)
+);
